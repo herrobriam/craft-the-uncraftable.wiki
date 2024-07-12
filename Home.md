@@ -4,7 +4,7 @@
 
 The trident recipe, based on the looks.
 
-![image](https://github.com/user-attachments/assets/dd38425c-312a-4ee9-9bf6-27103dc03915)
+![image](https://github.com/user-attachments/assets/36156c0e-4a00-4428-b68c-9032f7ca2a3b)
 
 Experience bottle recipe
 
