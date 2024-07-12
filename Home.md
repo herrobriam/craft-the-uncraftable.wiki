@@ -8,7 +8,7 @@ The trident recipe, based on the looks.
 
 Experience bottle recipe
 
-![image](https://github.com/user-attachments/assets/a5f6c3ba-34b9-4a48-a3f3-c6f8f35e57df)
+![image](https://github.com/user-attachments/assets/0d81ec82-d52b-4124-9ed2-cf841b88acf4)
 
 Bell recipe
 
